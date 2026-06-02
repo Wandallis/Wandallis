@@ -1,7 +1,8 @@
 # Olá, eu sou o Francisco Wandallis 👋 <br>
- 🎓 Estudante de Ciência de Engenharia de Software <br>
+ 🎓 Estudante de Engenharia de Software <br>
+ ⚡ Formação técnica em Tecnologia da informação <br>
  💻 Desenvolvedor Front-end e Mobile <br>
- 🚀 Focado em React, Next.js, React Native e TypeScript <br>
+ 🚀 Focado em React, Next.js, React Native, TypeScript e Nodejs <br>
 ##
 
 ##  Tecnologias 
